@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffdce9"><title>Для Марины 💗</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:24px 14px;min-height:100vh;background:radial-gradient(#fff9 1.5px,transparent 2px),linear-gradient(145deg,#fff0f6,#ffd3e5);background-size:28px 28px,auto;color:#75445d;font-family:Arial,sans-serif;display:flex;justify-content:center;align-items:center}
+main{width:min(100%,520px);text-align:center;background:#fffafceF;border:2px solid white;border-radius:30px;padding:24px 20px 30px;box-shadow:0 16px 50px #b84d7c25}
+.bow{font-size:38px}h1{font:clamp(34px,8vw,48px) Georgia,serif;color:#d95391;margin:10px 0}
+p{line-height:1.6}.tag{display:inline-block;border:1px dashed #e98ab4;background:#ffe5ef;border-radius:20px;padding:8px 13px;margin:5px;font-size:14px}
+.photo{width:100%;max-height:590px;object-fit:cover;object-position:center 25%;border-radius:20px;border:5px solid white;box-shadow:0 7px 24px #a84a7425;margin:12px 0}
+button{border:0;border-radius:30px;padding:15px 24px;background:linear-gradient(120deg,#ff9fc4,#df5d99);color:white;font-size:16px;font-weight:bold;box-shadow:0 6px 18px #e96da555;cursor:pointer;margin:12px 0}
+#gift{display:none;animation:show .5s ease}video{width:100%;border-radius:18px;margin-top:12px;background:#1c1018}
+.note{font-size:13px;color:#a4778e}.hearts{font-size:25px;margin-top:16px}
+@keyframes show{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+</style></head>
+<body><main>
+<div class="bow">🎀 ✨ 🎀</div><span class="tag">a little surprise for you</span>
+<h1>Привет, Марина! 💗</h1>
+<p>Сегодня всё внимание — тебе. Тут спрятан маленький сюрприз, сделанный с любовью и щепоткой розовых блёсток.</p>
+<img class="photo" src="assets/marina-greeting.jpeg" alt="Розовая открытка с поздравлением для Марины">
+<div><span class="tag">I'm just a girl 🥺👉👈</span><span class="tag">💐🌸💗</span></div>
+<button id="open">Открыть мой подарок 💌</button>
+<section id="gift">
+<h2 style="font:30px Georgia,serif;color:#d95391">С днём рождения, Марина!</h2>
+<p>Пусть в жизни будет побольше поводов улыбаться, красивых цветов и моментов, от которых внутри порхают бабочки. Ты заслуживаешь самого прекрасного! 🌷</p>
+<video controls playsinline preload="metadata">
+<source src="assets/surprise-video.mp4" type="video/mp4">
+Твой браузер не поддерживает воспроизведение видео.
+</video>
+<p class="note">Нажми ▶, чтобы посмотреть своё видео-сюрприз.</p>
+<div class="hearts">💗 🌸 🎀 🌸 💗</div>
+</section>
+<p class="note">С любовью и розовыми бантиками ✨</p>
+</main>
+<script>document.getElementById('open').addEventListener('click',()=>{document.getElementById('gift').style.display='block';document.getElementById('open').textContent='Сюрприз открыт! 💗';document.getElementById('gift').scrollIntoView({behavior:'smooth',block:'nearest'});});</script>
+</body></html>
